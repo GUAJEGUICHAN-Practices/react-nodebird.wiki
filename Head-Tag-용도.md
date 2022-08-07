@@ -1,4 +1,3 @@
-- 참고 링크
 - 용도
   - 모든 페이지마다 헤드 요소를 삽입할 수 있다.
   - 모든 페이지마다 head 태그 안에 style, script, meta, title 태그 등 을 사용할 수 있다.
@@ -21,3 +20,7 @@ export default function Home() {
 }
 
 ```
+
+- 참고 링크
+  - https://nextjs.org/docs/api-reference/next/head
+  - https://github.com/vercel/next.js/tree/canary/examples/head-elements
